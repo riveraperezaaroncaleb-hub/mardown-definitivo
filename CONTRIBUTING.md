@@ -94,3 +94,4 @@ Resumen del cambio realizado.
 2. Describe el paso a paso para reproducirlo.
 3. Incluye el entorno, la versión y las capturas de pantalla.
 4. Propón una solución si es posible.
+hoal
